@@ -1,0 +1,1 @@
+{"name":"sweety-server","type":"module","scripts":{"start":"node --env-file=.env index.js","seed":"node --env-file=.env seed.js","test":"node --test"},"dependencies":{"bcrypt":"^6.0.0","express":"^5.1.0","jsonwebtoken":"^9.0.2","pg":"^8.13.0"}}
